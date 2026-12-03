@@ -44,3 +44,25 @@ if choice ==3:
     print("Disponibelt belopp: ", amount)
 
 ```
+
+### Exercise 3
+
+```
+from random import randint
+
+tal = randint(1, 20)
+
+guess = int(input("Gissa på ett tal mellan 1 och 20"))
+
+while True:
+    if guess == tal:
+       print("Du gissade rätt tal!")
+       break
+    if guess < tal:
+        print("Du gissade för lågt!")
+        guess = int(input("Gissa igen "))
+    if guess > tal:
+       print("Du gissade för högt!")
+       guess = int(input("Gissa igen "))
+    
+```
