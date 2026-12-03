@@ -1,19 +1,36 @@
-### Uppgift 1 – Gissa talet
+### Exercise 1 – Gissa talet
 
 ```
 Skapa ett enkelt gissningsspel.
 
 Programmet ska:
 
-Slumpa fram ett tal mellan 1 och 20.
+1. Slumpa fram ett tal mellan 1 och 20. (Random)
 
-Låta användaren gissa talet.
+2. Låta användaren gissa talet. (Input)
 
-Om gissningen är för låg ska programmet skriva "För lågt!".
+3. Om gissningen är för låg ska programmet skriva "För lågt!".
 
-Om gissningen är för hög ska programmet skriva "För högt!".
+4. Om gissningen är för hög ska programmet skriva "För högt!".
 
-När användaren gissar rätt ska programmet skriva "Grattis! Du gissade rätt!".
+5. När användaren gissar rätt ska programmet skriva "Grattis! Du gissade rätt!".
 
 Använd random, input, if, else och while.
+Tips! Använd while loop medans användarens gisnning inte är lika med random talet
+```
+### Exercise 2
+
+```
+Övning – Bankkonto
+
+Skapa ett program där användaren börjar med 1 000 kr på sitt konto.
+
+1. Användaren får sätta in pengar.
+
+2. Användaren får ta ut pengar.
+
+3. Kontot får aldrig gå under 0 kr.
+
+4. Skriv ut saldot efter varje transaktion.
+
 ```
