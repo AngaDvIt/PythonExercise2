@@ -24,14 +24,21 @@ amount = 1000
 
 choice = int(input("Väj ett av följande val:\n1. Sätta in pengar \n2.Ta ut pengar\n3.Få disponibelt belopp"))
 
-
 if  choice == 1:
     deposit = int(input("Hur mycket pengar vill du sätta in?"))
     amount= amount + deposit
     print("Nytt saldo ", amount)
 if choice ==2:
     withdraw = int(input("Hur mycket pengar vill du ta ut?"))
-    amount = amount - withdraw
+    if amount - withdraw < 0:
+        print("Det finns inte tillräckligt med pengar!")
+    else:
+        amount = amount - withdraw
+        print("Nytt saldo ", amount)
+
+if choice ==3:
+    print("Disponibelt belopp: ", amount)
+
     print("Saldo ", amount)
 if choice ==3:
     print("Disponibelt belopp: ", amount)
