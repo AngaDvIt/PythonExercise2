@@ -1,6 +1,4 @@
-### Exercise 1 – Gissa talet
-
-Uppgift 5 – Pris med rabatt
+### Exercise 1– Pris med rabatt
 ```
 
 En tröja kostar 400 kr. Butiken erbjuder 25 % rabatt.
